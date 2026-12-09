@@ -1,0 +1,9 @@
+{
+  "uuid": "gdm-auto-select-user@melihcimen.github.io",
+  "name": "GDM Auto Select User",
+  "description": "On the GDM login screen, if there is only one user, skip the user list and go straight to the password or fingerprint prompt.",
+  "shell-version": ["50"],
+  "session-modes": ["gdm"],
+  "url": "https://github.com/melihcimen/gdm-auto-select-user",
+  "version": 1
+}
