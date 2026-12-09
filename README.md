@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.png" width="128" alt=""></p>
+
 # GDM Auto Select User
 
 If your computer has only one user, the GDM login screen still makes you click
